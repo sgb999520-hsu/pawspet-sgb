@@ -1,0 +1,5 @@
+{
+  "name": "PawsHome - 寵物領養平台",
+  "description": "一個溫暖且直觀的寵物領養平台，連結待領養的毛孩與愛心家庭。",
+  "requestFramePermissions": ["geolocation"]
+}
