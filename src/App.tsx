@@ -71,7 +71,7 @@ type UserProfile = {
   role: 'user' | 'admin';
 };
 
-const API_BASE = 'http://localhost:3001/api';
+const API_BASE = '/api';
 // Initial state helper
 const getInitialUser = () => {
   const saved = localStorage.getItem('pawshome_user');
